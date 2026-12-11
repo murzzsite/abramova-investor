@@ -25,6 +25,8 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/TG7THXXVF6'
   // sticky bar
   safe(() => {
     const bar = $('#bar'), hero = $('#top');
+    if (!bar) return;
+    if (!hero) { bar.classList.add('show'); return; }
     const f = () => bar.classList.toggle('show', hero.getBoundingClientRect().bottom < 80);
     addEventListener('scroll', f, { passive: true }); f();
   });
@@ -60,6 +62,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/TG7THXXVF6'
   // calc
   safe(() => {
     const M = $('#cM'), Y = $('#cY'), R = $('#cR'), N = $('#cName');
+    if (!M) return;
     const fmt = n => Math.round(n).toLocaleString('ru-RU').replace(/ /g, ' ') + ' ₽';
     const yw = n => n + (n % 10 === 1 && n !== 11 ? ' год' : (n % 10 >= 2 && n % 10 <= 4 && (n < 10 || n > 20)) ? ' года' : ' лет');
     const rows = $('#rows'), sum = $('#sum'), txt = $('#sumTxt'), st = $('#stamp');
@@ -104,6 +107,7 @@ const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/TG7THXXVF6'
   // carousel
   safe(() => {
     const tr = $('#track'), bar = $('#progBar');
+    if (!tr) return;
     const prog = () => {
       const max = tr.scrollWidth - tr.clientWidth, p = max > 0 ? tr.scrollLeft / max : 0;
       const w = bar.parentElement.clientWidth * 0.8;
