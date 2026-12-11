@@ -1,26 +1,21 @@
 {
   "site": "https://investor.abramova-elena.ru",
   "updated": "2026-12-11",
-  "awaiting": [
-    {
-      "slug": "s-chego-nachat-investirovat-s-nulya",
-      "path": "articles/s-chego-nachat-investirovat-s-nulya.md",
-      "title": "С чего начать инвестировать с нуля: порядок первых шагов для новичка",
-      "description": "С чего начать инвестировать новичку: порядок первых шагов от подушки безопасности и цели до брокера, первых покупок и дневника сделок. Без обещаний доходности.",
-      "reading_time": "9 мин чтения",
-      "preview_url": "https://investor.abramova-elena.ru/blog/preview/e94c5c7ef320/s-chego-nachat-investirovat-s-nulya/"
-    },
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "skolko-deneg-nuzhno-chtoby-nachat-investirovat",
-      "path": "articles/skolko-deneg-nuzhno-chtoby-nachat-investirovat.md",
       "title": "Сколько денег нужно, чтобы начать инвестировать: честный ответ для новичка",
-      "description": "Сколько денег нужно, чтобы начать инвестировать новичку: от каких сумм можно стартовать, как выбрать свою сумму и чем регулярные взносы лучше разовой покупки.",
-      "reading_time": "7 мин чтения",
-      "preview_url": "https://investor.abramova-elena.ru/blog/preview/3192c351033a/skolko-deneg-nuzhno-chtoby-nachat-investirovat/"
+      "date": "2026-12-18"
     }
   ],
-  "scheduled": [],
   "published": [
+    {
+      "slug": "s-chego-nachat-investirovat-s-nulya",
+      "title": "С чего начать инвестировать с нуля: порядок первых шагов для новичка",
+      "url": "https://investor.abramova-elena.ru/blog/s-chego-nachat-investirovat-s-nulya/",
+      "date": "2026-12-11"
+    },
     {
       "slug": "strah-poteryat-dengi-pri-investirovanii",
       "title": "Страх потерять деньги при инвестировании: как с ним работать и не бросить дело",
