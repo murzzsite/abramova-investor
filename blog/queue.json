@@ -9,17 +9,14 @@
       "description": "Простое объяснение для начинающих: чем отличаются акции, облигации и фонды, какие у них риски и как выбирать под свою цель.",
       "reading_time": "4 мин чтения",
       "preview_url": "https://investor.abramova-elena.ru/blog/preview/b16799fd734b/aktsii-obligatsii-i-fondy-v-chem-raznitsa/"
-    },
-    {
-      "slug": "kak-vybrat-brokera-nachinayuschemu",
-      "path": "articles/kak-vybrat-brokera-nachinayuschemu.md",
-      "title": "Как выбрать брокера, если вы только начинаете",
-      "description": "На что смотреть при выборе брокера: лицензия, комиссии, тарифы, приложение и вывод денег. Вопросы до открытия счёта.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://investor.abramova-elena.ru/blog/preview/725096a0f0e5/kak-vybrat-brokera-nachinayuschemu/"
     }
   ],
   "scheduled": [
+    {
+      "slug": "kak-vybrat-brokera-nachinayuschemu",
+      "title": "Как выбрать брокера, если вы только начинаете",
+      "date": "2026-12-25"
+    },
     {
       "slug": "skolko-deneg-nuzhno-chtoby-nachat-investirovat",
       "title": "Сколько денег нужно, чтобы начать инвестировать: честный ответ для новичка",
