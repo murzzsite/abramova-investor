@@ -1,7 +1,24 @@
 {
   "site": "https://investor.abramova-elena.ru",
-  "updated": "2026-12-13",
-  "awaiting": [],
+  "updated": "2026-12-14",
+  "awaiting": [
+    {
+      "slug": "aktsii-obligatsii-i-fondy-v-chem-raznitsa",
+      "path": "articles/aktsii-obligatsii-i-fondy-v-chem-raznitsa.md",
+      "title": "Акции, облигации и фонды: чем они отличаются",
+      "description": "Простое объяснение для начинающих: чем отличаются акции, облигации и фонды, какие у них риски и как выбирать под свою цель.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://investor.abramova-elena.ru/blog/preview/b16799fd734b/aktsii-obligatsii-i-fondy-v-chem-raznitsa/"
+    },
+    {
+      "slug": "kak-vybrat-brokera-nachinayuschemu",
+      "path": "articles/kak-vybrat-brokera-nachinayuschemu.md",
+      "title": "Как выбрать брокера, если вы только начинаете",
+      "description": "На что смотреть при выборе брокера: лицензия, комиссии, тарифы, приложение и вывод денег. Вопросы до открытия счёта.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://investor.abramova-elena.ru/blog/preview/725096a0f0e5/kak-vybrat-brokera-nachinayuschemu/"
+    }
+  ],
   "scheduled": [
     {
       "slug": "skolko-deneg-nuzhno-chtoby-nachat-investirovat",
