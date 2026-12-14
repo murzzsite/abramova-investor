@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Набор для запуска бота - Елена Абрамова</title>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#e9eff0;color:#0f2633;font:400 1.0625rem/1.55 'Source Serif 4',Georgia,serif;padding:14px}
+main{max-width:980px;margin:0 auto;display:grid;gap:14px}
+section,header{background:#fdfdf9;padding:clamp(20px,4vw,40px);min-width:0}
+h1,h2,.btn{font-family:'Golos Text',system-ui,sans-serif}
+h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.05;letter-spacing:-.03em}
+h2{font-size:1.375rem;margin-bottom:14px;letter-spacing:-.02em}
+header p{margin-top:12px}
+#post{background:#d5e4ee;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;margin-bottom:16px}
+.btn{display:inline-block;background:#f4b52b;color:#0f2633;border:0;font-weight:700;font-size:1rem;padding:14px 22px;text-decoration:none;text-align:center;cursor:pointer}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.stories div{display:flex;flex-direction:column;gap:8px}
+img{display:block;width:100%;height:auto}
+.qr{max-width:320px;margin:0 0 16px;border:2px solid #0f2633}
+a{color:inherit;overflow-wrap:anywhere}
+@media(max-width:640px){.stories{grid-template-columns:1fr;max-width:300px;margin-inline:auto}.btn{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Набор для запуска бота</h1>
+<p>Пост для вашей страницы, три сторис и QR-код. Всё ведёт в ваш бот с гайдом «7 ловушек начинающего инвестора».</p>
+</header>
+<section>
+<h2>Пост</h2>
+<div id="post">Возвращаюсь в соцсети и начну с вопроса, который часто останавливает новичков: а если я ошибусь и потеряю деньги?
+
+Я финансовый аналитик, инвестор и психолог. Знаю, что начать часто мешает не отсутствие большой суммы, а страх ошибиться и шум вокруг: кому верить, что покупать, когда продавать.
+
+Для тех, кто только присматривается к инвестициям, есть мой бесплатный гайд «7 ловушек начинающего инвестора»: разбор типичных ошибок, упражнения и решения. Ответьте в боте на один вопрос и получите его:
+https://t.me/Abramova_invest_bot?start=06c63692b581
+
+Материалы образовательные и не являются индивидуальной инвестиционной рекомендацией. Вложения не гарантируют доход.</div>
+<button class="btn" type="button" id="copy">Скопировать пост</button>
+</section>
+<section>
+<h2>Три сторис</h2>
+<p>Выкладывайте по порядку. На третью добавьте стикер «Ссылка» с адресом бота: с того же телефона QR-код не отсканировать. Нажмите на кнопку под картинкой, чтобы скачать её.</p>
+<div class="stories">
+<div><img src="launch/story-1.png" width="1080" height="1920" alt="Сторис 1: Хочется инвестировать, а страшно ошибиться?"><a class="btn" href="launch/story-1.png" download="storis-1.png">Скачать сторис 1</a></div>
+<div><img src="launch/story-2.png" width="1080" height="1920" alt="Сторис 2: гайд «7 ловушек начинающего инвестора»"><a class="btn" href="launch/story-2.png" download="storis-2.png">Скачать сторис 2</a></div>
+<div><img src="launch/story-3.png" width="1080" height="1920" alt="Сторис 3: заберите гайд в боте, QR-код"><a class="btn" href="launch/story-3.png" download="storis-3.png">Скачать сторис 3</a></div>
+</div>
+</section>
+<section>
+<h2>QR-код на бота</h2>
+<img class="qr" src="launch/qr-bot.png" alt="QR-код на бота Елены Абрамовой">
+<p style="margin-bottom:16px">Для визиток, слайдов и печатных материалов. Ссылка: <a id="link" href="https://t.me/Abramova_invest_bot?start=06c63692b581">t.me/Abramova_invest_bot?start=06c63692b581</a></p>
+<a class="btn" href="launch/qr-bot.png" download="qr-bot.png">Скачать QR-код</a>
+<button class="btn" type="button" id="copyLink">Скопировать ссылку</button>
+</section>
+</main>
+<script>
+function copy(btn,text){var label=btn.textContent;function done(t){btn.textContent=t;setTimeout(function(){btn.textContent=label},2500)}
+function old(){var a=document.createElement('textarea');a.value=text;document.body.appendChild(a);a.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();done(ok?'Скопировано':'Выделите текст и скопируйте вручную')}
+if(navigator.clipboard)navigator.clipboard.writeText(text).then(function(){done('Скопировано')},old);else old()}
+document.getElementById('copy').onclick=function(){copy(this,document.getElementById('post').textContent)};
+document.getElementById('copyLink').onclick=function(){copy(this,document.getElementById('link').href)};
+</script>
+</body>
+</html>
