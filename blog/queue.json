@@ -1,6 +1,6 @@
 {
   "site": "https://investor.abramova-elena.ru",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "awaiting": [
     {
       "slug": "aktsii-obligatsii-i-fondy-v-chem-raznitsa",
@@ -11,14 +11,14 @@
       "preview_url": "https://investor.abramova-elena.ru/blog/preview/b16799fd734b/aktsii-obligatsii-i-fondy-v-chem-raznitsa/"
     }
   ],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "kak-vybrat-brokera-nachinayuschemu",
       "title": "Как выбрать брокера, если вы только начинаете",
+      "url": "https://investor.abramova-elena.ru/blog/kak-vybrat-brokera-nachinayuschemu/",
       "date": "2026-12-25"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "skolko-deneg-nuzhno-chtoby-nachat-investirovat",
       "title": "Сколько денег нужно, чтобы начать инвестировать: честный ответ для новичка",
