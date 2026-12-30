@@ -270,3 +270,26 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.2)}
 .cookie[hidden]{display:none}
 .cookie p{flex:1}
 @media (max-width:600px){.cookie{flex-direction:column;align-items:stretch}.cookie .btn{width:100%}}
+/* Each year stays legible when the four-column ledger no longer fits. */
+.calc__grid > *, .calc__form > *, .book > *, .book__top > div {min-width:0}
+.calc__form input {min-width:0;max-width:100%}
+.book__sum, .book__txt, .ledger caption {overflow-wrap:anywhere}
+@media (max-width:560px){
+  .calc__grid, .book, .calc__form {grid-template-columns:minmax(0,1fr)}
+  .book {padding:16px;gap:18px}
+  .book__top {display:block}
+  .book__sum {font-size:clamp(24px,7vw,34px)}
+  .book__top .stamp {display:none}
+  .ledger,.ledger caption,.ledger tbody {display:block}
+  .ledger thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .ledger tbody tr {display:block;border:1px solid var(--ink);margin-bottom:12px}
+  .ledger tbody tr:last-child {margin-bottom:0}
+  .ledger td {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 6px;border:0;padding:7px 10px;font-size:15px}
+  .ledger td::before {font:500 14px var(--f-head);text-align:left}
+  .ledger td:first-child {background:var(--mint);font-weight:700}
+  .ledger td:first-child::before {content:"Год"}
+  .ledger td:nth-child(2)::before {content:"Всего внесено"}
+  .ledger td:nth-child(3)::before {content:"Проценты"}
+  .ledger td:last-child {border-top:1px solid var(--ink);font-weight:700}
+  .ledger td:last-child::before {content:"Итого";font-weight:700}
+}
