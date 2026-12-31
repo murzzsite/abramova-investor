@@ -370,12 +370,13 @@ ym(114668679,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
       <form id="leadForm" novalidate>
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <label class="fld">Имя<input type="text" name="name" required autocomplete="given-name"></label>
-        <label class="fld">Телефон или Telegram<input type="tel" name="phone" required autocomplete="tel" placeholder="+7"></label>
+        <label class="fld">Телефон или Telegram<input type="tel" inputmode="text" name="phone" required autocomplete="tel" placeholder="@ник или номер"></label>
         <label class="fld">Тариф
           <select name="tier" id="tierSel"><option>Пока не знаю</option><option>Старт</option><option>Инвестор</option><option>Премиум VIP</option></select>
         </label>
         <label class="agree"><input type="checkbox" name="consent" value="yes" required><span>Согласен(на) на обработку персональных данных (имя и контакт) для ответа на заявку, на условиях <a href="privacy.html" target="_blank" rel="noopener">политики конфиденциальности</a>.</span></label>
         <button class="bar-btn" type="submit">Отправить заявку</button>
+        <p id="leadFormStatus" role="status" aria-live="polite" aria-atomic="true" style="grid-column:1/-1;font-size:16px;line-height:1.45;overflow-wrap:anywhere;margin:12px 0 0" hidden></p>
       </form>
     </div>
   </div>
@@ -436,7 +437,7 @@ ym(114668679,"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});
   <p>Мы используем Яндекс.Метрику для статистики посещений, она сохраняет cookie. Ещё браузер хранит служебные данные, нужные для работы страницы. Подробнее в <a href="privacy.html#cookie">политике конфиденциальности</a>.</p>
   <button class="btn btn--sm" id="cookieOk" type="button">Понятно</button>
 </div>
-<script src="script.js"></script>
+<script src="script.js?v=6395f4208e"></script>
 <script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"abramova-investor",p:location.pathname||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
 </body>
 </html>
